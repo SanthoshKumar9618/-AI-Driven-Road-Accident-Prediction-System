@@ -1,0 +1,230 @@
+/* CrowdFeedback.css */
+
+.crowd-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.crowd-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 1024px) {
+  .crowd-grid {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+
+.crowd-form {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 24px;
+}
+
+.crowd-form h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.crowd-form label,
+.crowd-form fieldset legend {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  margin-top: 16px;
+  color: #333;
+}
+
+.crowd-form input[type="text"],
+.crowd-form select,
+.crowd-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.crowd-form textarea {
+  resize: vertical;
+}
+
+.icon-input {
+  position: relative;
+}
+
+.icon-input .icon {
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+.icon-input input {
+  padding-left: 32px;
+}
+
+.crowd-form fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.crowd-form fieldset label {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.crowd-form fieldset input[type="radio"] {
+  margin-right: 6px;
+}
+
+.crowd-form button {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0d9488;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.crowd-form button:hover {
+  background-color: #0f766e;
+}
+
+.crowd-form button .icon {
+  margin-right: 8px;
+}
+
+.crowd-reports {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.crowd-reports h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.report-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9fafb;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.report-type {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  color: #111827;
+}
+
+.report-type .icon {
+  margin-right: 8px;
+  color: #4f46e5;
+}
+
+.urgency {
+  padding: 4px 8px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.urgency.low {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.urgency.medium {
+  background-color: #fef9c3;
+  color: #92400e;
+}
+
+.urgency.high {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.report-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.875rem;
+  color: #6b7280;
+  padding: 0 16px 12px;
+}
+
+.report-meta .icon {
+  margin-right: 4px;
+  color: #6b7280;
+}
+
+.report-footer {
+  border-top: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.report-footer button {
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.report-footer button:hover {
+  color: #4f46e5;
+}
+
+.report-footer button .icon {
+  margin-right: 6px;
+}
+
+.no-reports {
+  text-align: center;
+  color: #9ca3af;
+  padding: 48px 0;
+}
+
+.no-reports .icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+  color: #d1d5db;
+}

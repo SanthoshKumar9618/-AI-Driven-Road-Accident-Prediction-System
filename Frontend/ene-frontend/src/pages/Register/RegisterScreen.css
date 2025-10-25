@@ -1,0 +1,191 @@
+:root {
+  --primary-color: #007bff;
+  --error-color: red;
+  --text-muted: #666;
+  --bg-button: #000;
+  --bg-button-hover: #1a1a1a;
+  --font-size-small: 0.8rem;
+  --font-size-medium: 0.85rem;
+  --font-size-base: 1rem;
+  --input-border: 1px solid #ccc;
+  --input-radius: 4px;
+  --shadow-light: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.register-container {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* ✅ Optional dark overlay for better readability */
+.register-container::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 0;
+}
+
+/* ✅ The actual card/form container */
+.register-form-container {
+  position: relative;
+  z-index: 1;
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  width:80%;
+  max-width:400px;
+  max-height: 90vh;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+
+.register-form-container::-webkit-scrollbar {
+  display: none;
+}
+
+
+.register-form-title {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+
+.register-form-description {
+  text-align: center;
+  margin-bottom: 10px;
+  color: var(--text-muted);
+}
+
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.register-form-label {
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  text-align: left;
+  align-items: flex-start;
+}
+
+
+.register-form-input,
+.register-form-select,
+.register-form-textarea {
+  padding: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  border: var(--input-border);
+  border-radius: var(--input-radius);
+  font-size: 14px;
+}
+
+
+.register-form-textarea {
+  resize: vertical;
+  min-height: 40px;
+}
+
+
+.register-form-note {
+  font-size: var(--font-size-small);
+  margin-top: 5px;
+}
+
+
+.register-error-message {
+  color: var(--error-color);
+  font-size: var(--font-size-medium);
+  margin-top: 4px;
+  display: block;
+}
+
+
+.register-password-wrapper {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+
+.register-eye-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #555;
+}
+
+
+.register-info-text {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-small);
+  color: var(--text-muted);
+  margin-top: 6px;
+  gap: 6px;
+}
+
+
+.register-error-with-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+
+.register-info-icon-inline {
+  color: var(--primary-color);
+  cursor: pointer;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+
+.register-form-button {
+  width: 100%;
+  background-color: var(--bg-button);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+.register-form-button:hover:enabled {
+  background-color: var(--bg-button-hover);
+  transform: translateY(-1px);
+}
+
+
+.register-form-button:disabled {
+  background-color: #ccc;
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+

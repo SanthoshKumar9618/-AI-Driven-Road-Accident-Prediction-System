@@ -1,0 +1,113 @@
+/* Full background container */
+.login-container {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Logo positioning */
+.logo-top-right {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  width: 80px;
+  height: auto;
+}
+
+/* Transparent card */
+.login-card {
+  background-color: rgba(255, 255, 255, 0.88);
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 360px;
+}
+
+.login-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.login-card label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #333;
+  font-weight: 500;
+}
+
+.login-card input[type="email"],
+.login-card input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0 20px 0;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #444;
+}
+
+.forgot-password {
+  font-size: 14px;
+  color: #007BFF;
+  text-decoration: none;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background-color: #333;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-card button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 18px;
+  color: #444;
+  font-size: 14px;
+}
+
+.register-link span {
+  color: #007BFF;
+  cursor: pointer;
+  text-decoration: underline;
+}
